@@ -1,5 +1,6 @@
 """
 ------ Python Port Scanner ------
+REQUIREMENTS:
 
 1. Should be able to pass an IP address as a command-line argument. (1.5 marks)
 
